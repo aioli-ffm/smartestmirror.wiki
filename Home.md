@@ -8,7 +8,7 @@ Currently, Ubuntu 16.04 LTS (xenial) is installed together with the complete Jet
 
 ## System-stuff
 
-* Rotate display: xrandr --output HDMI-0 --rotate right
+* Rotate display: (ssh -X, DISPLAY=:0) xrandr --output HDMI-0 --rotate right
 
 ## Software-Framework
 
