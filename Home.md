@@ -7,7 +7,7 @@ Jetson-TX2-SDK and updates can be found here: http://developer.nvidia.com/embedd
 Currently, Ubuntu 16.04 LTS (xenial) is installed together with the complete JetPack-L4T-3.1 bundle.
 
 Additional software installed:
-* libcec-dev libcec3  python-libcec
+* libcec-dev libcec3  python-libcec cec-utils
 
 
 ## System-stuff
