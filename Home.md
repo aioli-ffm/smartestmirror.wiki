@@ -13,6 +13,7 @@ Additional software installed:
 ## System-stuff
 
 * Rotate display: (ssh -X, DISPLAY=:0) xrandr --output HDMI-0 --rotate right
+* udev-rule for motionsensing: SUBSYSTEMS=="usb", ATTRS{idProduct}=="7523", ATTRS{idVendor}=="1a86", SYMLINK+="arduino_motionsensor"
 
 ## Software-Framework
 
